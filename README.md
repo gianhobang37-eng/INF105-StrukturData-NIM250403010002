@@ -5,8 +5,16 @@
 - **Kelas:** [B]
 
 ## Screenshot Hasil Eksekusi Program & Unittest
-*( ![alt text](image.png)`python praktikum_11.py` dan `python -m unittest test_praktikum_11.py`![alt text](image.png)![alt text](image.png) )*
 
+### Hasil Eksekusi Program (`python praktikum_11.py`)
+![Hasil Program](praktikum_py.png)
+
+### Hasil Eksekusi Unittest (`python -m unittest test_praktikum_11.py`)
+![alt text](tets_praktikum_11.py.png)
+
+
+### Eksekusi Custom Queue
+![Hasil Custom Queue](custom_queue.py.png)
 ## Pertanyaan Analisis 1
 Pada graf tak berarah (`directed=False`), hasil cetakan Adjacency Matrix bersifat simetris terhadap diagonal utama (`matrix[u][v] == matrix[v][u]`) karena setiap sisi berlaku dua arah sehingga nilai bobotnya dicatat pada kedua koordinat simpul. Jika parameter `directed=True` diaktifkan, sifat simetri tersebut tidak lagi berlaku secara umum karena sisi bersifat satu arah (`u -> v`), sehingga `matrix[u][v]` dapat bernilai bobot sementara `matrix[v][u]` tetap `0` kecuali sisi arah sebaliknya juga ditambahkan.
 
